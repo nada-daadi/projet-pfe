@@ -1,0 +1,176 @@
+# ============================================================
+#  OXYGÈNE FM — Monorepo .gitignore
+#  Covers: React Native / Expo (frontend) + FastAPI (backend)
+# ============================================================
+
+# ─── Environment Variables ───────────────────────────────────
+# Never commit secrets — fill env.txt with names only
+.env
+.env.*
+!.env.example
+!env.txt
+# ─── General / OS ────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+# ─── Logs ────────────────────────────────────────────────────
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+# ─── Editor / IDE ────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+# ============================================================
+#  FRONTEND — React Native / Expo
+# ============================================================
+# Dependencies
+node_modules/
+# Expo
+.expo/
+.expo-shared/
+dist/
+web-build/
+
+# Native build artifacts
+android/build/
+android/.gradle/
+android/app/build/
+android/app/release/
+android/local.properties
+ios/build/
+ios/Pods/
+ios/DerivedData/
+
+# Compiled output
+*.jsbundle
+*.jsbundle.map
+
+# App bundles & binaries
+*.apk
+*.aab
+*.ipa
+*.xcarchive
+
+# EAS / Expo secrets
+.easignore
+eas-build-pre-install.sh
+
+# React Native cache
+.react-native/
+# Testing
+coverage/
+jest_cache/
+# TypeScript
+*.tsbuildinfo
+
+# ============================================================
+#  BACKEND — Python / FastAPI
+# ============================================================
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.env.bak
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+pytestdebug.log
+# Jupyter Notebook
+.ipynb_checkpoints
+# pyenv / poetry / pipenv
+.python-version
+poetry.lock
+Pipfile.lock
+# MyPy / type checkers
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+# Celery
+celerybeat-schedule
+celerybeat.pid
+# SageMath
+*.sage.py
+# Spyder
+.spyderproject.db
+.spyproject
+# Rope
+.ropeproject
+# Translations (compiled)
+*.mo
+# Django (in case you ever migrate)
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+# FastAPI / Uvicorn temp files
+*.pid
+# Generated audio / temp files (TTS service)
+audio_files/
+tmp_audio/
+*.mp3
+*.m4a
+# ─── Keep these ───────────────────────────────────────────────
+!assets/
+!constants/translations/
+!patches/
+!requirements.txt
+!runtime.txt
+!Procfile
+android/app/google-services.json"aymen.json" 
+"Git.txt" 
+".env" 
+LatestOxygene/aymen.json 

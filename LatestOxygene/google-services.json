@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "840008945757",
+    "project_id": "radio-oxygene-56145",
+    "storage_bucket": "radio-oxygene-56145.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:840008945757:android:1e0fe8fd36db728b397db4",
+        "android_client_info": {
+          "package_name": "com.bejaouiaymen.Oxygene"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "531046854594-p61et8ffos6a1j099lhofv6n2apvk0pm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bejaouiaymen.Oxygene",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "531046854594-1jab0rcj9auq7faahbtv2e6q0s3dosq5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCn4X3OFqG8B-lHOF1Izyv2RpjT6kvmlxM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "531046854594-1jab0rcj9auq7faahbtv2e6q0s3dosq5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

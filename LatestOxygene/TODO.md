@@ -1,0 +1,4 @@
+- [x] Inspect and identify existing RTL/i18n direction handling (done: TranslationProvider + useTranslation only updates i18n-js locale; no RTL).
+- [x] Implement global RTL toggle using `I18nManager.forceRTL` when redux `languageReducer.language` becomes `ar`.
+- [x] Update header options (hooks/useScreenOptions.tsx) to respect RTL (swap align/left/right props and avoid hardcoded left/right).
+- [ ] Quick sanity check by running the app or typecheck if available (optional).

@@ -1,0 +1,79 @@
+{
+  "expo": {
+    "name": "Radio Oxygene",
+    "slug": "Oxygene",
+    "version": "1.0.43",
+    "sdkVersion": "54.0.0",
+    "orientation": "default",
+    "icon": "./assets/icons/Logo_Oxygene.png",
+    "scheme": "myapp",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/icons/Logo_Oxygene.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#081431"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0,
+      "url": "https://u.expo.dev/3cde5c8b-7455-416e-98c5-1e4be2e14904"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "versionCode": 54,
+      "permissions": [
+        "CAMERA_ROLL",
+        "WRITE_EXTERNAL_STORAGE",
+        "NOTIFICATIONS",
+        "CAMERA_ROLL",
+        "WRITE_EXTERNAL_STORAGE",
+        "NOTIFICATIONS"
+      ],
+      "softwareKeyboardLayoutMode": "resize",
+      "edgeToEdgeEnabled": true,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icons/Logo_Oxygene.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.bejaouiaymen.Oxygene",
+      "googleServicesFile": "./google-services.json"
+    },
+    "web": {
+      "favicon": "./assets/images/favicon.png"
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "3cde5c8b-7455-416e-98c5-1e4be2e14904"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-build-properties",
+      "expo-font",
+      "expo-web-browser",
+      "expo-localization",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "The app needs access to your photos to let you upload an avatar."
+        }
+      ],
+      "@react-native-google-signin/google-signin",
+      [
+        "onesignal-expo-plugin",
+        {
+          "mode": "production"
+        }
+      ]
+    ],
+    "owner": "nadadaadis-organization",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    }
+  }
+}
